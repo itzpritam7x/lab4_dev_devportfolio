@@ -118,7 +118,7 @@ Semester 4: Full-Stack Application
 Semester 5: AI/ML Projects + Internship
 Semester 6: Capstone + Placement Preparation
 
-Mentor: Faculty Member / Senior Student: ______________________
+Mentor: Dr. Ankita Gupta
 
 Conclusion
 My goal is to develop strong programming, problem-solving, and AI/ML skills throughout my undergraduate programme. I will focus on practical projects, coding platforms, certifications, internships, and continuous learning to become industry-ready by the end of Semester 6.
