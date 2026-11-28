@@ -40,7 +40,7 @@ K.R. Mangalam University
 B.Tech AI & ML – Six Semester Learning Roadmap
 
 Student Name: Pritam Singh
-Specialisation: Track B – Data Science & AI/ML
+Specialisation: Track B –   AI/ML
 
 Semester 1 – Foundations
 - Python Programming Basics
